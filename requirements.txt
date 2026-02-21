@@ -1,0 +1,7 @@
+llama-index-core
+llama-index-vector-stores-pinecone
+llama-index-embeddings-huggingface
+llama-index-llms-groq
+pinecone-client
+python-dotenv
+gradio>=5.0.0
