@@ -1,14 +1,4 @@
----
-title: Study Assistant
-emoji: 📚
-colorFrom: indigo
-colorTo: blue
-sdk: gradio
-sdk_version: 5.12.0
-app_file: app.py
-pinned: false
-license: mit
----
+
 # 📚 Study Assistant — RAG Chatbot
 
 A Retrieval-Augmented Generation chatbot that answers questions from your course notes and study materials.
